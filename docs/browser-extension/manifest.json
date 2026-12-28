@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Send to E2",
+  "version": "1.0.0",
+  "description": "Sends a link to an Enigma2 receiver with the plugin E2BridgeCockpit: right-click the link, Send to E2.",
+  "minimum_chrome_version": "103",
+  "icons": { "128": "icon.png" },
+  "action": { "default_title": "Send to E2: settings" },
+  "background": { "service_worker": "background.js" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "permissions": ["contextMenus", "notifications", "storage"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"]
+}

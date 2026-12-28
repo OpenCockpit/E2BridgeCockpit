@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Send to E2</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 30em; margin: 2em auto; padding: 0 1em; font: 15px/1.5 system-ui, sans-serif; }
+  label { display: block; margin: 1em 0; }
+  input { display: block; box-sizing: border-box; width: 100%; padding: .5em; font: inherit; }
+  button { padding: .5em 1em; font: inherit; }
+  small { opacity: .75; }
+</style>
+</head>
+<body>
+<h1>Send to E2</h1>
+<form id="form">
+  <label>Address of the box (as for OpenWebif)
+    <input id="address" required placeholder="192.168.1.50 or https://box:443" autocomplete="off" spellcheck="false"></label>
+  <label>User (empty if OpenWebif asks for no login)
+    <input id="user" autocomplete="off" spellcheck="false"></label>
+  <label>Password
+    <input id="password" type="password" autocomplete="off"></label>
+  <button>Save and test</button>
+  <p id="status" role="status"></p>
+  <small>The password is stored unencrypted in this browser profile. With an http address it also goes over the network unencrypted.</small>
+</form>
+<script src="box.js"></script>
+<script src="options.js"></script>
+</body>
+</html>

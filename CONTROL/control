@@ -1,0 +1,5 @@
+Description: E2BridgeCockpit
+Maintainer: xcentaurix
+Package: enigma2-plugin-extensions-e2bridgecockpit
+Architecture: all
+Depends: python3-yt-dlp, enigma2-plugin-systemplugins-jobcockpit
